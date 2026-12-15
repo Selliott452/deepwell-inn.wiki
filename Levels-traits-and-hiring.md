@@ -44,7 +44,7 @@ Monsters drawn by [noise](https://github.com/Selliott452/deepwell-inn/wiki/The-d
 
 Everyone has one, with a perk and a catch.
 
-|  | Trait | Perk | Catch | Helps |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Trait | Perk | Catch | Helps |
 | :-: | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-bold.png" width="32" alt=""> | **Bold** | +15% attack | Takes 10% more damage from foes | Themself |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-cautious.png" width="32" alt=""> | **Cautious** | Takes 15% less damage from foes | −10% attack | Themself |

@@ -4,7 +4,7 @@ Anyone or anything with a blue outline can be clicked.
 
 ## People
 
-|  | Name | Role | Arrives | What they do |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Role | Arrives | What they do |
 | :-: | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-steward.png" width="32" alt=""> | Wick | Steward | From the start | Builds beds and hires artisans |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-keeper.png" width="32" alt=""> | Old Brannoc | Innkeeper | From the start | Opens the recruiting board |
@@ -29,7 +29,7 @@ The four workshops at the top of the inn start empty. Wick hires artisans **in a
 
 You need at least one adventurer before you can hire an artisan.
 
-|  | Artisan | Trade | Makes |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Artisan | Trade | Makes |
 | :-: | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-smith.png" width="32" alt=""> | Garrick | Blacksmith | Metal weapons, plate and shields |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-leather.png" width="32" alt=""> | Tove | Leatherworker | Bows, crossbows, quivers, leather armor and fur cloaks |

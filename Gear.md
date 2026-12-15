@@ -8,7 +8,7 @@ Capes, amulets and rings fit anyone. Weapons, armor and off hands depend on clas
 
 Every class can fight with a one-handed weapon and an off hand, or with a two-handed weapon.
 
-|  | Weapon | Hands | Used by | What sets it apart |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Weapon | Hands | Used by | What sets it apart |
 | :-: | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-sword.png" width="32" alt=""> | Longsword | One | Warrior, Rogue | The plain standard |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-axe.png" width="32" alt=""> | Battleaxe | One | Warrior | +1 attack |
@@ -24,7 +24,7 @@ Every class can fight with a one-handed weapon and an off hand, or with a two-ha
 
 ### Off hands
 
-|  | Off hand | Used by | Gives |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Off hand | Used by | Gives |
 | :-: | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-shield.png" width="32" alt=""> | Shield | Warrior, Cleric | Defence |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-tome.png" width="32" alt=""> | Tome | Mage, Cleric | Attack and health |
@@ -37,7 +37,7 @@ A two-handed weapon leaves no room for an off hand, so the game always compares 
 
 Armor covers head, chest, legs, boots and gloves.
 
-|  | Type | Worn by | Defence | Extra |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Type | Worn by | Defence | Extra |
 | :-: | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-cloth-chest.png" width="32" alt=""> | Cloth | Mage, Cleric | Low | Attack on every piece |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-leather-chest.png" width="32" alt=""> | Leather | Rogue, Ranger | Medium | Crit on head, gloves and boots |

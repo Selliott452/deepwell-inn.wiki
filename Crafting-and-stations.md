@@ -1,6 +1,6 @@
 Four artisans make gear from gold and materials. Wick hires them. See [Artisans](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#artisans).
 
-|  | Artisan | Makes | Main material |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Artisan | Makes | Main material |
 | :-: | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-smith.png" width="32" alt=""> | **Garrick**, blacksmith | Metal weapons, plate and shields | Ore |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-leather.png" width="32" alt=""> | **Tove**, leatherworker | Bows, crossbows, quivers, leather armor and fur cloaks | Hide |
