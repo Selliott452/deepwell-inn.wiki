@@ -31,7 +31,18 @@ Every class can fight with a one-handed weapon and an off hand, or with a two-ha
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-knife.png" width="32" alt=""> | Parrying dagger | Rogue | Attack and crit |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-quiver.png" width="32" alt=""> | Quiver | Ranger | Attack and crit |
 
-A two-handed weapon leaves no room for an off hand, so the game always compares it with **both** hands together. The ▲ marks and **Equip best from stash** already take that into account.
+Item text says One-handed or Two-handed. Point at any gear icon to see that and its level.
+
+A two-handed weapon leaves no room for an off hand, so the game always compares it with **both** hands together:
+
+| They hold | You look at | What is compared |
+| --- | --- | --- |
+| One-handed weapon and off hand | Two-handed weapon | It replaces both pieces |
+| One-handed weapon and off hand | One-handed weapon, or off hand | It replaces that one piece, and the other stays |
+| Two-handed weapon | One-handed weapon | It is paired with the best off hand in the stash, if there is one |
+| Two-handed weapon | Off hand | It is paired with the best one-handed weapon in the stash. Without one, it can't be equipped |
+
+When a partner comes from the stash, the comparison names it and the button says **Equip both**. For a weapon there is also **Only this**, which leaves the off hand empty. The ▲ marks and **Equip best from stash** follow the same rules.
 
 ## Armor
 
@@ -43,7 +54,13 @@ Armor covers head, chest, legs, boots and gloves.
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-leather-chest.png" width="32" alt=""> | Leather | Rogue, Ranger | Medium | Crit on head, gloves and boots |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-plate-chest.png" width="32" alt=""> | Plate | Warrior, Cleric | High | None |
 
+**Heavier armor always gives more defence.** For the same piece, item level and rarity, leather beats cloth and plate beats leather. Cloth and leather armor never roll bonus defence, so they can’t overtake it.
+
 The chest piece gives the most, then legs, then head, then gloves and boots. Gloves of every type add a little attack.
+
+## Item level
+
+Every piece shows its level, wherever you see it. **A level 24 item suits a level 24 adventurer**, though anyone can wear it. Level covers the piece’s basic strength only: rarity and special bonuses come on top.
 
 ## Rarity
 
@@ -61,7 +78,7 @@ A special bonus adds to the name:
 | Name | Adds |
 | --- | --- |
 | of Embers | Attack |
-| of the Mountain | Defence |
+| of the Mountain | Defence. Never on cloth or leather armor |
 | of Vigor | Health |
 | of Precision | Crit |
 
@@ -118,20 +135,20 @@ These are Common pieces, by the floor they drop on. Real ones vary a little eith
 | Piece | B1 | B10 | B25 | B50 | B75 | B100 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Cloth head | +1 def | +2 atk<br>+3 def | +5 atk<br>+5 def | +10 atk<br>+7 def | +15 atk<br>+10 def | +20 atk<br>+12 def |
-| Leather head | +1 def<br>+1% crit | +4 def<br>+1% crit | +6 def<br>+2% crit | +10 def<br>+2% crit | +13 def<br>+3% crit | +16 def<br>+3% crit |
-| Plate head | +1 def | +6 def | +9 def | +15 def | +20 def | +25 def |
+| Leather head | +2 def<br>+1% crit | +4 def<br>+1% crit | +6 def<br>+2% crit | +10 def<br>+2% crit | +13 def<br>+3% crit | +16 def<br>+3% crit |
+| Plate head | +3 def | +6 def | +9 def | +15 def | +20 def | +25 def |
 | Cloth chest | +1 atk<br>+1 def | +5 atk<br>+6 def | +11 atk<br>+9 def | +21 atk<br>+15 def | +31 atk<br>+20 def | +41 atk<br>+25 def |
-| Leather chest | +1 def | +8 def | +12 def | +19 def | +26 def | +33 def |
-| Plate chest | +1 def | +12 def | +19 def | +29 def | +40 def | +50 def |
+| Leather chest | +2 def | +8 def | +12 def | +19 def | +26 def | +33 def |
+| Plate chest | +3 def | +12 def | +19 def | +29 def | +40 def | +50 def |
 | Cloth legs | +1 def | +3 atk<br>+4 def | +6 atk<br>+6 def | +12 atk<br>+9 def | +18 atk<br>+12 def | +24 atk<br>+15 def |
-| Leather legs | +1 def | +5 def | +7 def | +11 def | +16 def | +20 def |
-| Plate legs | +1 def | +7 def | +11 def | +17 def | +24 def | +30 def |
+| Leather legs | +2 def | +5 def | +7 def | +11 def | +16 def | +20 def |
+| Plate legs | +3 def | +7 def | +11 def | +17 def | +24 def | +30 def |
 | Cloth boots | +1 def | +1 atk<br>+2 def | +3 atk<br>+3 def | +6 atk<br>+4 def | +9 atk<br>+6 def | +12 atk<br>+7 def |
-| Leather boots | +1 def<br>+1% crit | +2 def<br>+1% crit | +4 def<br>+2% crit | +6 def<br>+2% crit | +8 def<br>+3% crit | +10 def<br>+3% crit |
-| Plate boots | +1 def | +4 def | +6 def | +9 def | +12 def | +15 def |
+| Leather boots | +2 def<br>+1% crit | +3 def<br>+1% crit | +4 def<br>+2% crit | +6 def<br>+2% crit | +8 def<br>+3% crit | +10 def<br>+3% crit |
+| Plate boots | +3 def | +4 def | +6 def | +9 def | +12 def | +15 def |
 | Cloth gloves | +1 def | +4 atk<br>+2 def | +9 atk<br>+3 def | +18 atk<br>+4 def | +27 atk<br>+6 def | +36 atk<br>+7 def |
-| Leather gloves | +1 def<br>+1% crit | +3 atk<br>+2 def<br>+1% crit | +6 atk<br>+4 def<br>+2% crit | +12 atk<br>+6 def<br>+2% crit | +18 atk<br>+8 def<br>+3% crit | +24 atk<br>+10 def<br>+3% crit |
-| Plate gloves | +1 def | +3 atk<br>+4 def | +6 atk<br>+6 def | +12 atk<br>+9 def | +18 atk<br>+12 def | +24 atk<br>+15 def |
+| Leather gloves | +2 def<br>+1% crit | +3 atk<br>+3 def<br>+1% crit | +6 atk<br>+4 def<br>+2% crit | +12 atk<br>+6 def<br>+2% crit | +18 atk<br>+8 def<br>+3% crit | +24 atk<br>+10 def<br>+3% crit |
+| Plate gloves | +3 def | +3 atk<br>+4 def | +6 atk<br>+6 def | +12 atk<br>+9 def | +18 atk<br>+12 def | +24 atk<br>+15 def |
 
 ### Cape, amulet and ring
 
@@ -175,10 +192,10 @@ It is a good guide, not a rule. You may want more health or defence on a Warrior
 
 ## The stash
 
-Nothing limits how much you can store. You can show only weapons, armor, jewelry or supplies, and sort by rarity, value or slot. Select a piece to see how it compares for everyone.
+Nothing limits how much you can store. You can show only weapons, armor, jewelry or supplies, and sort by rarity, level, value or slot. Select a piece to see how it compares for everyone, and point at a person there to see their old and new gear side by side. Click them to close the stash and open their equipment.
 
 - You can only swap gear while that person is at the inn.
-- On Auto, people pick up upgrades by themselves before each delve.
+- **Equip best from stash**, on the character sheet, puts on every upgrade at once.
 
 ## Selling
 

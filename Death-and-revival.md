@@ -5,14 +5,13 @@ Death is a setback, not the end of someone's story.
 - **Their pack stays where they fell**, with its gold, gear, materials and potions. Anyone who reaches that spot picks it up.
 - **The gear they wore stays with them**, and comes back when they do.
 - The survivors turn for home at once.
-- **Auto turns off.** Turn it back on when the party is ready.
 - After your first death, Vesk the necromancer moves into the crypt beside the cellar stairs.
 
 ## Raising the fallen
 
 <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-necro.png" width="48" alt="">
 
-Talk to Vesk. You need a free bed.
+Talk to Vesk. You need a free bed, or a free [reserve spot](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves).
 
 | Level | 5 | 10 | 17 | 30 | 50 | 80 | 120 | 150 |
 | --- | --: | --: | --: | --: | --: | --: | --: | --: |
@@ -32,7 +31,8 @@ Sister Maren brings back whoever led the party down, for free, at 30% of their h
 
 - Keep [potions and belts](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones) up to date. The party only turns back for wounds once somebody is **out of potions**.
 - Set the target a floor or two shallower after a close call.
-- Bring a Cleric. A Lightbringer of level 6 or higher also saves one person from a killing blow each delve.
+- Bring a Cleric. Someone who can [interrupt](https://github.com/Selliott452/deepwell-inn/wiki/Combat#combinations) prevents a lot of damage too.
+- Read the [battle report](https://github.com/Selliott452/deepwell-inn/wiki/Combat#the-battle-report) after a bad fight. It shows what hurt each person, and which monsters did it.
 - Use **Recall** if you don't like what you see.
 - [Homeward stones](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones#homeward-stones) shorten the dangerous walk home.
 

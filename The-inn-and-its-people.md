@@ -6,8 +6,9 @@ Anyone or anything with a blue outline can be clicked.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Role | Arrives | What they do |
 | :-: | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-steward.png" width="32" alt=""> | Wick | Steward | From the start | Builds beds and hires artisans |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-steward.png" width="32" alt=""> | Wick | Steward, who walks the crafting hall | From the start | Builds beds, hires artisans and [upgrades them](https://github.com/Selliott452/deepwell-inn/wiki/Crafting-and-stations#upgrade-costs) |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-keeper.png" width="32" alt=""> | Old Brannoc | Innkeeper | From the start | Opens the recruiting board, and [improves it](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#upgrading-the-board) for gold |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-manager.png" width="32" alt=""> | Oswin | Party manager | From the start | Opens the party overview, and from there everyone's summary, [equipment](https://github.com/Selliott452/deepwell-inn/wiki/Gear) and specialization. He sits at the left table in the adventurers' room |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-cook.png" width="32" alt=""> | Hilde | Cook | From the start | Serves one food and one drink to the party |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-bard.png" width="32" alt=""> | Pell | Bard | From the start | Runs the tutorial and explains everything |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-healer.png" width="32" alt=""> | Sister Maren | Healer | After your first delve | Brews potions, and revives the party leader if everyone falls |
@@ -40,7 +41,7 @@ See [Crafting and stations](https://github.com/Selliott452/deepwell-inn/wiki/Cra
 
 ## Beds
 
-One bed houses one adventurer, up to five.
+One bed houses one adventurer, up to five. [Reserves](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves) don't need one.
 
 | Bed | 1st | 2nd | 3rd | 4th | 5th |
 | --- | --: | --: | --: | --: | --: |
@@ -48,7 +49,7 @@ One bed houses one adventurer, up to five.
 
 From the third bed on, the beds you have must be full first. People waiting in the crypt count as filling a bed.
 
-Adventurers rest in their own bed when hurt. In bed they recover 1 health every 2 turns. Elsewhere in the inn it is 1 every 6 turns. A Hearty adventurer recovers 1 more each time, and some [drinks](https://github.com/Selliott452/deepwell-inn/wiki/The-kitchen#drinks) speed up rest.
+Adventurers rest in their own bed when hurt. In bed they recover 1 health every 2 turns. Elsewhere in the inn it is 1 every 6 turns. Some [drinks](https://github.com/Selliott452/deepwell-inn/wiki/The-kitchen#drinks) speed up rest.
 
 ## Places to click
 
@@ -58,6 +59,7 @@ Adventurers rest in their own bed when hurt. In bed they recover 1 health every 
 | Recruiting board | New adventurers to hire, fresh every dawn, and the board's [upgrades](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#upgrading-the-board) |
 | Stash chests | Everything you own: gear, materials and potions |
 | Calendar, on the wall of the adventurers' room | The month and its festivals |
+| Training dummy, once Garrick has built it | The party overview, with your [reserves](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves) |
 | Stats board | Totals for your inn, the last delve, each adventurer's record, and trophies |
 | Workshops, kitchen, crypt and stall | Click the person who works there |
 
@@ -67,11 +69,9 @@ The ten plaques on the wall of the adventurers' room show your proudest kills, g
 
 | Cost | Amount |
 | --- | --- |
-| Board | 2 gold per adventurer each dawn |
+| Board | 2 gold per adventurer in the party each dawn |
 | Board on Landlord's Due (day 20) | 6 gold per adventurer |
 | Food and drink | Depends on the dish. See [The kitchen](https://github.com/Selliott452/deepwell-inn/wiki/The-kitchen) |
-
-A Hearty adventurer counts as two people for both.
 
 ## Time
 

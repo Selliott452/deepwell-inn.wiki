@@ -26,10 +26,10 @@ You run an inn above a hundred-floor dungeon. You build beds, hire adventurers, 
 
 | Page | What it covers |
 | --- | --- |
-| [The party and delving](https://github.com/Selliott452/deepwell-inn/wiki/The-party-and-delving) | Orders, Auto, Auto progress, what makes a party turn back, and what they carry |
-| [Classes and abilities](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities) | The five classes, their two paths each, and every ability at every rank |
+| [The party and delving](https://github.com/Selliott452/deepwell-inn/wiki/The-party-and-delving) | Orders, hunting, Auto progress, what makes a party turn back, and what they carry |
+| [Classes and abilities](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities) | The five classes, their two paths each, every ability, and tactics |
 | [Levels, traits and hiring](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring) | Stats, experience, personality traits and the recruiting board |
-| [Combat](https://github.com/Selliott452/deepwell-inn/wiki/Combat) | How damage works, who monsters attack, and every status effect |
+| [Combat](https://github.com/Selliott452/deepwell-inn/wiki/Combat) | What to watch for, how damage and defence work, the battle report, and every status effect |
 
 ## Items
 
@@ -37,7 +37,7 @@ You run an inn above a hundred-floor dungeon. You build beds, hire adventurers, 
 | --- | --- |
 | [Gear](https://github.com/Selliott452/deepwell-inn/wiki/Gear) | Slots, weapons, armor, rarity, item stats and selling |
 | [Crafting and stations](https://github.com/Selliott452/deepwell-inn/wiki/Crafting-and-stations) | The four artisans, station levels, quality chances and upgrade costs |
-| [Patterns](https://github.com/Selliott452/deepwell-inn/wiki/Patterns) | All 57 patterns, with bonuses, costs and where to find them |
+| [Patterns](https://github.com/Selliott452/deepwell-inn/wiki/Patterns) | All 93 patterns, with bonuses, costs and where to find them |
 | [Materials](https://github.com/Selliott452/deepwell-inn/wiki/Materials) | The 40 materials and what each is for |
 | [Potions, belts, packs and stones](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones) | Healing potions, potion belts, bigger packs and homeward stones |
 
@@ -46,7 +46,7 @@ You run an inn above a hundred-floor dungeon. You build beds, hire adventurers, 
 | Page | What it covers |
 | --- | --- |
 | [The dungeon](https://github.com/Selliott452/deepwell-inn/wiki/The-dungeon) | The ten zones, loot, chests, traps, noise and waystones |
-| [Monsters](https://github.com/Selliott452/deepwell-inn/wiki/Monsters) | All 48 monsters with their stats, plus elites |
+| [Monsters](https://github.com/Selliott452/deepwell-inn/wiki/Monsters) | All 44 monsters, the five jobs they do, and elites |
 | [Guardians](https://github.com/Selliott452/deepwell-inn/wiki/Guardians) | The ten guardians and how to beat them |
 
 ## The short version

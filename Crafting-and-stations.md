@@ -7,32 +7,32 @@ Four artisans make gear from gold and materials. Wick hires them. See [Artisans]
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-tailor.png" width="32" alt=""> | **Linnet**, tailor | Cloth armor, capes, staves, wands and tomes | Herbs |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-jewel.png" width="32" alt=""> | **Ozric**, jeweler | Rings and amulets | Gems |
 
-What they can make depends on the [patterns](https://github.com/Selliott452/deepwell-inn/wiki/Patterns) you know. Three of them also make something for the whole party: bigger packs, potion belts and homeward stones. See [Potions, belts, packs and stones](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones).
+What they can make depends on the [patterns](https://github.com/Selliott452/deepwell-inn/wiki/Patterns) you know. Each of them also makes something for the whole party: bigger packs, potion belts and homeward stones (see [Potions, belts, packs and stones](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones)), and Garrick's [training dummy](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves).
 
 ## Station levels
 
 Each artisan has their own station, from level 1 to 12. A higher level means:
 
-- **Stronger gear**, made for a deeper floor.
+- **New patterns.** Every basic pattern gets a new, stronger version, and most levels add something they could not make before. See [Patterns](https://github.com/Selliott452/deepwell-inn/wiki/Patterns#a-new-version-at-every-level).
 - **Better odds** of good quality.
 - **Bigger pattern bonuses.** Each level adds half the listed bonus, so level 5 gives three times as much.
 - **Different materials.** The station works the materials of the zone its level matches.
 - **A higher price** for each craft.
 
-| Level | Makes gear for | Works materials from | Pattern bonus | Gold per craft | Materials per craft |
-| --: | --- | --- | --: | --: | --: |
-| 1 | B1 | Cellars | ×1 | ×1.25 | ×1 |
-| 2 | B5 | Cellars | ×1.5 | ×1.75 | ×1.5 |
-| 3 | B10 | Cellars | ×2 | ×2.25 | ×2.5 |
-| 4 | B15 | Fungal Warrens | ×2.5 | ×2.75 | ×3 |
-| 5 | B25 | Flooded Halls | ×3 | ×3.25 | ×3 |
-| 6 | B35 | Ossuary | ×3.5 | ×3.75 | ×3 |
-| 7 | B45 | Sunless Forge | ×4 | ×4.25 | ×3 |
-| 8 | B55 | Frozen Deep | ×4.5 | ×4.75 | ×3 |
-| 9 | B65 | Crystal Caverns | ×5 | ×5.25 | ×3 |
-| 10 | B75 | Webbed Dark | ×5.5 | ×5.75 | ×3 |
-| 11 | B85 | Infernal Furnace | ×6 | ×6.25 | ×3 |
-| 12 | B95 | Abyss | ×6.5 | ×6.75 | ×3 |
+| Level | Makes gear for | [Gear level](https://github.com/Selliott452/deepwell-inn/wiki/Gear#item-level) | Works materials from | Pattern bonus | Gold per craft | Materials per craft |
+| --: | --- | --- | --- | --: | --: | --: |
+| 1 | B1 | 6–10 | Cellars | ×1 | ×1.25 | ×1 |
+| 2 | B5 | 12–16 | Cellars | ×1.5 | ×1.75 | ×1.5 |
+| 3 | B10 | 20–24 | Cellars | ×2 | ×2.25 | ×2.5 |
+| 4 | B15 | 27–31 | Fungal Warrens | ×2.5 | ×2.75 | ×3 |
+| 5 | B25 | 42–46 | Flooded Halls | ×3 | ×3.25 | ×3 |
+| 6 | B35 | 57–61 | Ossuary | ×3.5 | ×3.75 | ×3 |
+| 7 | B45 | 72–76 | Sunless Forge | ×4 | ×4.25 | ×3 |
+| 8 | B55 | 87–91 | Frozen Deep | ×4.5 | ×4.75 | ×3 |
+| 9 | B65 | 102–106 | Crystal Caverns | ×5 | ×5.25 | ×3 |
+| 10 | B75 | 117–121 | Webbed Dark | ×5.5 | ×5.75 | ×3 |
+| 11 | B85 | 132–136 | Infernal Furnace | ×6 | ×6.25 | ×3 |
+| 12 | B95 | 147–151 | Abyss | ×6.5 | ×6.75 | ×3 |
 
 The last two columns multiply the base costs on the [patterns page](https://github.com/Selliott452/deepwell-inn/wiki/Patterns).
 
@@ -57,9 +57,13 @@ You never get a Poor piece from an artisan. These are the chances for **starting
 
 **Patterns you find or unlock never come out Common.** Their Common chance is added to Uncommon.
 
-A Rare, Epic or Legendary piece gets its own reveal. Unlike drops, crafted quality depends only on the station's level, not on how deep you have been.
+Point at a pattern, or press and hold it on a touchscreen, to see what it can turn out: the chance of each rarity, the range of each stat, and the unique and random bonuses that are added on top.
+
+Each craft shows what you made and who it would be an upgrade for. Click it to find the piece in the stash. Rare, Epic and Legendary pieces get their own reveal. Unlike drops, crafted quality depends only on the station's level, not on how deep you have been.
 
 ## Upgrade costs
+
+**Wick, the steward, upgrades your artisans.** His window shows what each upgrade brings. A ▲ next to an artisan’s level in the workshops means you can afford their next one.
 
 You need to have reached the floor shown, as well as paying. From level 4 on, each step needs materials from the next zone, so each guardian you beat opens another upgrade.
 

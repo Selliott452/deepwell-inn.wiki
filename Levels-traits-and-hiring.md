@@ -27,6 +27,10 @@ Whoever lands the killing blow gets the full experience. Party members within 10
 
 Each floor has a level (B1 is 4, B10 is 18, B50 is 78, B100 is 153). You get full experience up to 5 levels above it. Past that it drops by a tenth for each level, and stops completely at 15 levels above.
 
+### When a floor is above you
+
+People more than 3 levels below a floor's level are **outmatched** there. Each level past the first 3 takes 2% off the damage they deal and adds 2% to the damage they take, up to 30%. Their party card shows **Low level** in red; hover over it to see how much.
+
 ### More experience
 
 | Source | Bonus |
@@ -42,24 +46,24 @@ Monsters drawn by [noise](https://github.com/Selliott452/deepwell-inn/wiki/The-d
 
 ## Personality traits
 
-Everyone has one, with a perk and a catch.
+About two in three recruits have one, with a perk and a catch that take effect in the dungeon. The rest have no trait. Your first two recruits always have one.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Trait | Perk | Catch | Helps |
 | :-: | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-bold.png" width="32" alt=""> | **Bold** | +15% attack | Takes 10% more damage from foes | Themself |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-cautious.png" width="32" alt=""> | **Cautious** | Takes 15% less damage from foes | −10% attack | Themself |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-greedy.png" width="32" alt=""> | **Greedy** | The party finds 15% more gold | Costs a quarter more to hire | Whole party |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-studious.png" width="32" alt=""> | **Studious** | The party earns 10% more XP | 10% less health | Whole party |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-lucky.png" width="32" alt=""> | **Lucky** | The party finds better gear | Costs half again to hire | Whole party |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-hearty.png" width="32" alt=""> | **Hearty** | 15% more health, and rests faster | Counts double for board and meals | Themself |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-greedy.png" width="32" alt=""> | **Greedy** | The party finds 15% more gold | This unit's abilities recharge 10% slower | Whole party |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-studious.png" width="32" alt=""> | **Studious** | The party earns 10% more XP | This unit has 10% less health | Whole party |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-lucky.png" width="32" alt=""> | **Lucky** | 15% of the gear the party finds is a rarity higher | 1 in 10 hits on this unit does double damage | Whole party |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/trait-hearty.png" width="32" alt=""> | **Hearty** | 15% more health, and potions heal them 25% more | Attacks 15% slower | Themself |
 
 - The party traits work while that person is in the dungeon, and **two of the same don't stack**.
-- Lucky gives each piece found a 15% chance to be one rarity higher, up to the best that floor allows.
-- The first three recruits never have Greedy or Lucky, which cost more to hire.
+- Lucky never lifts a find past the best rarity that floor allows. Poison and burning don't set off its catch.
+- Greedy slows the quick and main abilities. Hearty slows only ordinary attacks.
 
 ## The recruiting board
 
-New faces arrive every dawn: three, or five on Pilgrims' Feast.
+A new inn starts with a **Warrior** and a **Cleric** on the board, who wait until you have hired both. After that, new faces arrive every dawn: three, or five on Pilgrims' Feast.
 
 - **Their level** depends on your deepest floor. Down to B10, the best is half your deepest floor, rounded up, plus 1. Past that, it is about 65% of that floor's level. The weakest are about 60% of the best.
 - **Their price** is about 15 gold plus 22 for every level, and rises faster at high levels. Rarer recruits cost more. Pilgrims' Feast takes 40% off.
@@ -103,7 +107,28 @@ Old Brannoc, the innkeeper, improves the board for gold. Click him or the board 
 
 Each upgrade brings **new faces right away**, replacing whoever was on the board. At least one of them is Uncommon or better, so hire anyone you want to keep first.
 
-To let someone go, open their character sheet while they are at the inn and choose **Dismiss**. Their gear goes to the stash.
+## Reserves
+
+Garrick, the blacksmith, can build a **training dummy** in the adventurers' room. It keeps extra adventurers at the inn, outside the party of five.
+
+| Reserve spots | Reach | Gold | Materials |
+| --: | :-: | --: | --- |
+| 1 | B5 | 300 | 9 ore |
+| 2 | B12 | 1,500 | 24 sporeiron |
+| 3 | B25 | 6,000 | 30 tidesteel |
+| 4 | B40 | 20,000 | 36 grave iron |
+| 5 | B60 | 70,000 | 42 glacite |
+
+- Reserves spend their time in the adventurers' room. They need no bed, board or meals, and earn no XP.
+- They keep their gear, and you can change it and their specialization while they wait.
+- Swap people by **dragging** on the **Party** tab, which Oswin and the dummy open. You can drag the cards or the tabs beside them. The party comes first and the reserves after it, so dragging a reserve up into a full party moves its last member who is at the inn to the reserves. Dragging someone down brings the first reserve up.
+- To leave a spot in the party open, drag someone onto an **empty spot** in the reserves.
+- Only people who are at the inn can move out of the party.
+- When the party has no free bed, new hires and anyone Vesk raises join the reserves instead.
+
+## Letting someone go
+
+To let someone go, open their character sheet while they are at the inn and choose **Dismiss**, at the bottom of the Summary tab. It asks you to confirm, and all their gear goes back to the stash.
 
 ---
 

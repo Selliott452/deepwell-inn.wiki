@@ -1,30 +1,33 @@
-You start with **140 gold**, **3 healing potions**, no beds and three beginners on the recruiting board. One of the three is always a Warrior.
+You start with **140 gold**, **3 healing potions**, no beds, and a **Warrior** and a **Cleric** on the recruiting board. Those two wait there until you have hired both.
 
 ## The tutorial
 
-Click **Pell the bard** in the common room. Pell's lessons run from an empty inn to the first guardian, and a tick appears as you finish each goal. Lessons sit in the **Tutorial** tab beside the message log. You can skip one, end the tutorial, or ask Pell to repeat any lesson later.
+Click **Pell the bard** in the common room. Pell's 27 lessons run from an empty inn to the first guardian, and a tick appears as you finish each goal. They cover watching a fight, reading the [battle report](https://github.com/Selliott452/deepwell-inn/wiki/Combat#the-battle-report), and choosing [paths and tactics](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities#tactics). Lessons sit in the **Tutorial** tab beside the message log. You can skip one, or end the tutorial.
+
+Pell also has **a quick word** when something new comes up, such as the first ability that interrupts, the first ultimate, a delve that ended badly, or losing to a guardian. These carry on after the last lesson. Every lesson is listed by subject in Pell's window, so you can read it again at any time.
 
 ## Your first day
 
 1. **Build two beds.** Talk to Wick, the steward. Each bed houses one adventurer, and the first two cost 20 gold each.
-2. **Hire two adventurers.** Open the recruiting board. On day 1 each costs 38 to 46 gold. A Warrior with a Ranger, Mage or Cleric behind is a safe pair.
-3. **Put the sturdiest on top.** The person at the top of the party list leads and meets trouble first. Drag to change the order.
-4. **Send them to B1.** Click the cellar stairs, or use the orders under the party list.
+2. **Hire them both.** Open the recruiting board. Each costs 38 to 46 gold. The Warrior takes the hits and the Cleric heals. New faces arrive the morning after.
+3. **Put the Warrior on top.** The person at the top of the party list leads and meets trouble first. Drag to change the order.
+4. **Send them to B1.** Click the cellar stairs, or use the orders under the party list. There is always a chest plate down there that suits the Warrior.
 5. **Open the stash when they return.** A green ▲ marks anything better than what someone is wearing.
+6. **Protect the Cleric.** On the Warrior's Specialization tab, set who they attack to "Whoever threatens the back line".
 
 ## Your first weeks
 
 - **Potions.** Sister Maren arrives after your first delve. Turn on [Auto-brew](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones#potions) so nobody goes down without a potion.
-- **Artisans.** Wick can hire your first one for 40 gold. Pick whoever makes gear for the classes you have. See [Crafting and stations](https://github.com/Selliott452/deepwell-inn/wiki/Crafting-and-stations).
+- **Artisans.** Wick can hire your first one for 40 gold. After the first delve, that night's drinks bring your purse up to at least 80 gold, and the party brings home enough materials for a first craft, whichever artisan you pick. See [Crafting and stations](https://github.com/Selliott452/deepwell-inn/wiki/Crafting-and-stations).
 - **The trader.** Sabira sets up outside once a party has been to B3 and come home.
-- **Auto.** Turn it on to have the party keep delving on their own. See [Auto](https://github.com/Selliott452/deepwell-inn/wiki/The-party-and-delving#auto).
+- **Auto progress.** Tick it under the party list, and the party moves a floor deeper by itself whenever it is strong enough. See [Auto progress](https://github.com/Selliott452/deepwell-inn/wiki/The-party-and-delving#auto-progress).
 - **A third and fourth bed.** Bigger parties go much deeper. From the third bed on, the ones you have must be full first.
 - **A better recruiting board.** Old Brannoc can improve it for 60 gold, and then some recruits are Uncommon: stronger, and quicker to learn. Do it before you hire your third. See [Upgrading the board](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#upgrading-the-board).
 - **Potion belts.** The tailor can sew them once you have reached B4, so everyone carries two potions instead of one.
 
 ## When are we ready to go deeper?
 
-Each floor has a level. A party at that level, in gear from about that floor, can usually handle it.
+Each floor has a level. A full party at that level can usually handle it, if their gear keeps up. From B7 down, every slot should be filled, with gear from no more than about seven floors up. Old gear makes a floor much harder.
 
 | Floor | Level |
 | --- | --: |
@@ -41,7 +44,7 @@ Each floor has a level. A party at that level, in gear from about that floor, ca
 | B70 | 108 |
 | B100 | 153 |
 
-- If they keep turning back badly hurt, set a shallower floor for a while.
+- If they keep turning back badly hurt, set a shallower floor for a while, and read the [battle report](https://github.com/Selliott452/deepwell-inn/wiki/Combat#the-battle-report) to see why.
 - If nothing hurts them, go deeper. Floors far above their level teach them less.
 - Before a guardian, stop and prepare. The B10 guardian is best fought at level 18 or higher, with four or more people. See [Guardians](https://github.com/Selliott452/deepwell-inn/wiki/Guardians).
 
@@ -50,7 +53,7 @@ Each floor has a level. A party at that level, in gear from about that floor, ca
 - Gold, gear and materials only count once someone carries them home.
 - Every dawn you pay **2 gold board** for each adventurer, plus any food and drink you serve.
 - Your gold can go below zero. Nobody leaves, but you can't buy anything until it recovers.
-- Artisans work the materials of one [zone](https://github.com/Selliott452/deepwell-inn/wiki/The-dungeon#zones) at a time, so keep upgrading their stations as you go deeper.
+- Artisans work the materials of one [zone](https://github.com/Selliott452/deepwell-inn/wiki/The-dungeon#zones) at a time, so keep having Wick upgrade them as you go deeper. Each upgrade brings new things to make.
 - The game saves in your browser by itself. Clearing your browser data clears your inn.
 
 ---

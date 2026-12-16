@@ -5,14 +5,32 @@
 | Click anything outlined in blue in the inn | Open it, or talk to them |
 | Click someone in the party list | Pick them out, or follow them in the dungeon |
 | Click them again | Open their character sheet |
+| Click Oswin or the training dummy in the adventurers' room | Open the party overview |
 | Drag a card in the party list | Change the order. On a touchscreen, drag by the dots ⠿ |
 | Drag the dungeon map | Look around |
-| Scroll on the map, or use **+** and **−** | Zoom |
+| Scroll on the map, or use **+** and **−** in its bottom right corner | Zoom |
 | Click the small map in its corner | Jump to that spot |
 | Click an adventurer on the map | Follow them |
 | Click a floor button | Look at that floor |
+| Drag or scroll the row of floor buttons | Reach the other floors |
 
 On a phone, the party list runs sideways and the first card leads.
+
+## Tooltips
+
+Point at an ability, a piece of gear, a potion, a material or a trait icon to see what it does. On a touchscreen, press and hold it. Gear in the stash or at the trader also shows what would change for everyone who can use it, with ▲ beside anyone it's an upgrade for.
+
+## The party cards
+
+Down the left side of each card are four icons:
+
+| Icon | Shows |
+| --- | --- |
+| First and second ability | A dark shade that sweeps away like a clock as the ability recharges in a fight |
+| Ultimate | Fills with colour from the bottom up. A gold frame means it is ready |
+| Potion | How many potions they carry. At the inn, how many they will pack when they set off |
+
+An ability they haven't learned yet shows the level it unlocks at. Beside the [trait](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring) are the gear in their pack and the gold they carry, while they are away. Once the jeweler has cut [homeward stones](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones#homeward-stones), one sits at the end of that row, with a shade that sweeps away and the days left while they recharge. Clerics also show their heals left (✚).
 
 ## Keyboard
 
@@ -20,13 +38,15 @@ On a phone, the party list runs sideways and the first card leads.
 | --- | --- |
 | Escape | Closes the open window |
 | Alt + an arrow key, on a party card | Moves that person up or down the order |
+| Drag a card or tab on the character sheet | Changes the order, and swaps people with the [reserves](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves). On a touchscreen, hold it first or use a card's dots. Alt + an arrow key works too |
 | Tab and Enter | Reach and press buttons |
 
 ## Top of the screen
 
-The bar shows the day, your gold and your deepest floor, with three buttons:
+The bar shows the day, your gold and your deepest floor, with four buttons:
 
 - **Pause** or **Play**
+- **Battle report**, which adds up [all the fights of a delve](https://github.com/Selliott452/deepwell-inn/wiki/Combat#the-battle-report)
 - **Sound: on** or **off**
 - **New game**, which asks first and then erases your inn for good
 
@@ -34,7 +54,8 @@ The bar shows the day, your gold and your deepest floor, with three buttons:
 
 | Window | What's in it |
 | --- | --- |
-| Character sheet | What they wear, with a way to swap it, and **Class & abilities** for both paths and the next rank |
+| Character sheet | **Summary** for their trait, rarity, class and what that class brings before gear, **Equipment** for what they wear, and **Specialization** for both paths, their four abilities and [tactics](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities#tactics). It opens on the tab you used last. The tabs down its left side (along the top on a phone) switch between adventurers, with the reserves after the party. The gold **Party** tab, set apart from the rest, sums up everyone: health, experience, attack, defence, crit, average gear level and upgrades waiting in the stash. [Reserves](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves) are listed and swapped there too |
+| Battle report | What the party and the enemies did over a whole delve |
 | Stash | Everything you own, with filters, sorting and comparisons |
 | Stats board | **Overview**, **Last delve**, **Adventurers** and **Trophies** |
 | Calendar | The month, with today marked |

@@ -35,7 +35,6 @@ Hilde serves **one food and one drink** to the whole party. The effects last all
 - You pay for today when you choose a dish. You can switch back to something already paid for today at no cost.
 - You pay again each dawn.
 - If you can't afford it at dawn, Hilde goes back to plain fare or water, which come with board and do nothing.
-- A Hearty adventurer counts as two people.
 - Pilgrims' Feast (day 10) halves the price.
 
 ## What the effects mean
@@ -45,7 +44,7 @@ Hilde serves **one food and one drink** to the whole party. The effects last all
 | Less damage taken | Covers monsters, guardians and traps |
 | Double materials | A chance each time someone picks up materials lying on the floor |
 | Rest faster | That chance to recover double, each time they recover health at the inn |
-| Act faster | Everyone in the dungeon gets more turns |
+| Act faster | Everyone in the dungeon attacks more often |
 
 Food that raises attack or cuts damage is worth the most on the day you fight a guardian.
 
