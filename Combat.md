@@ -6,6 +6,8 @@ A fight starts when somebody sees a monster. Everyone within 14 tiles joins in, 
 
 You shape it with who you bring, what they wear, and their [tactics](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities#tactics).
 
+If there is no way through to the monster someone wants, they fight one they can reach until a way opens. In a tight corridor, fighters change places with a friend who can fight from further back.
+
 ## What to watch for
 
 Dangerous moves take a couple of seconds to wind up, so there is time to answer them.
