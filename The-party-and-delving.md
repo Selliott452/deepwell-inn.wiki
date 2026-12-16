@@ -82,7 +82,7 @@ A note under the button says what it is waiting for.
 
 ## The summary
 
-A window opens when the last person is home. It shows the deepest floor, kills, gold, gear, materials, each person's experience and damage, and any upgrades found. **Battle report** opens [how the fights went](https://github.com/Selliott452/deepwell-inn/wiki/Combat#the-battle-report). The latest one is always on the stats board under **Last delve**.
+A window opens when the last person is home, and the game waits until you close it. It shows the deepest floor, kills, gold, gear, materials, each person's experience and damage, and any upgrades found. **Battle report** opens [how the fights went](https://github.com/Selliott452/deepwell-inn/wiki/Combat#the-battle-report). The latest one is always on the stats board under **Last delve**.
 
 ---
 
