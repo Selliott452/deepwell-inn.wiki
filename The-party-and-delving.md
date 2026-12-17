@@ -25,6 +25,8 @@ If the whole party dies, Sister Maren brings back the one who led them down.
 | **Recall** | Brings the party home now |
 | **Auto progress** | Raises the target floor by itself when the party is ready |
 
+While the party is below, a card at the bottom left of the dungeon map shows what they are doing right now: heading down, exploring (and how much of the floor they have seen), hunting (and the time left before they come home), or heading home, with the reason and anything holding them up, such as a fight. The floor's name sits just above it. It also shows their health, how full their packs are, and the potions they have left.
+
 ## What happens on a delve
 
 1. Each person takes as many potions as their [belt](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones#potion-belts) holds, strongest first.
