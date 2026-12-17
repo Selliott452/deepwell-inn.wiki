@@ -7,7 +7,7 @@ Four artisans make gear from gold and materials. Wick hires them. See [Artisans]
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-tailor.png" width="32" alt=""> | **Linnet**, tailor | Cloth armor, capes, staves, wands and tomes | Herbs |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-jewel.png" width="32" alt=""> | **Ozric**, jeweler | Rings and amulets | Gems |
 
-What they can make depends on the [patterns](https://github.com/Selliott452/deepwell-inn/wiki/Patterns) you know. Each of them also makes something for the whole party: bigger packs, potion belts and homeward stones (see [Potions, belts, packs and stones](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones)), and Garrick's [training dummy](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves).
+What they can make depends on the [patterns](https://github.com/Selliott452/deepwell-inn/wiki/Patterns) you know. A workshop lists the patterns with a unique bonus first, found and zone patterns together, then the basic ones, split by kind (weapons, armour, off hands and so on). Each of them also makes something for the whole party: bigger packs, potion belts and homeward stones (see [Potions, belts, packs and stones](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones)), and Garrick's [training dummy](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#reserves).
 
 ## Station levels
 
