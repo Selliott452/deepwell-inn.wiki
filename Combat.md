@@ -93,7 +93,7 @@ See [Monsters](https://github.com/Selliott452/deepwell-inn/wiki/Monsters) for th
 
 Press **Battle report** at the top of the screen. It is also in the summary when the party comes home and on the stats board under **Last delve**, and you can click the note that appears when a fight ends. It adds up every fight of the delve: the one under way, and the last one that saw any fighting. The [delve summary](https://github.com/Selliott452/deepwell-inn/wiki/The-party-and-delving#the-summary) sums up a whole trip.
 
-**The party** shows each person's damage, healing, and what hurt them. **The enemies** shows how many of each monster were slain, how much they hurt the party and with which attacks, and who they brought down. It is the quickest way to see why a delve went badly.
+**The party** shows each person's damage, healing, and what hurt them. A Scoundrel's line also counts the skills its Jackpot recharged and the ultimate charge it gave the others, since that help shows up in their damage, not the Scoundrel's. **The enemies** shows how many of each monster were slain, how much they hurt the party and with which attacks, and who they brought down. It is the quickest way to see why a delve went badly.
 
 ## Staying alive
 
