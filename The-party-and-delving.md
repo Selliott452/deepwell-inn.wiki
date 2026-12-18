@@ -63,7 +63,8 @@ After **half a day** of hunting on B1 to B4, or **a day and a half** from B5 dow
 Tick **Auto progress** and, during a delve or at the end of one, the target goes one floor deeper when both of these are true:
 
 - The floor is cleared with everyone above 60% health, **or** a delve came home with every pack full and nobody lost.
-- The party's average level is no more than 2 below the next floor's level.
+- Down to B50: the party's average level is no more than 2 below the next floor's level.
+- Below B50: the party's average [gear level](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring#what-each-level-gives) is at least that of gear from 5 floors above the next one, or 3 floors above a guardian.
 
 A note under the button says what it is waiting for.
 
