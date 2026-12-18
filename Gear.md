@@ -14,8 +14,8 @@ Every class can fight with a one-handed weapon and an off hand, or with a two-ha
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-axe.png" width="32" alt=""> | Battleaxe | One | Warrior | +1 attack |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-mace.png" width="32" alt=""> | Mace | One | Warrior, Cleric | +1 defence |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-dagger.png" width="32" alt=""> | Dagger | One | Rogue | Less attack, +5% crit |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-spear.png" width="32" alt=""> | Spear | One | Warrior | Defence worth a fifth of its attack |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-staff.png" width="32" alt=""> | Staff | Two | Mage, Cleric | Hits hard, with health |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-spear.png" width="32" alt=""> | Spear | One | Warrior, Druid | Defence worth a fifth of its attack |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-staff.png" width="32" alt=""> | Staff | Two | Mage, Cleric, Druid | Hits hard, with health |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-bow.png" width="32" alt=""> | Shortbow | Two | Ranger | Hits hard |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-great.png" width="32" alt=""> | Greatsword | Two | Warrior | Hits hardest of all |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-twin.png" width="32" alt=""> | Twin blades | Two | Rogue | Hits hard, +6% crit |
@@ -27,7 +27,7 @@ Every class can fight with a one-handed weapon and an off hand, or with a two-ha
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Off hand | Used by | Gives |
 | :-: | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-shield.png" width="32" alt=""> | Shield | Warrior, Cleric | Defence |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-tome.png" width="32" alt=""> | Tome | Mage, Cleric | Attack and health |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-tome.png" width="32" alt=""> | Tome | Mage, Cleric, Druid | Attack and health |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-knife.png" width="32" alt=""> | Parrying dagger | Rogue | Attack and crit |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-quiver.png" width="32" alt=""> | Quiver | Ranger | Attack and crit |
 
@@ -51,7 +51,7 @@ Armor covers head, chest, legs, boots and gloves.
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Type | Worn by | Defence | Extra |
 | :-: | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-cloth-chest.png" width="32" alt=""> | Cloth | Mage, Cleric | Low | Attack on every piece |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-leather-chest.png" width="32" alt=""> | Leather | Rogue, Ranger | Medium | Crit on head, gloves and boots |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-leather-chest.png" width="32" alt=""> | Leather | Rogue, Ranger, Druid | Medium | Crit on head, gloves and boots |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/armor-plate-chest.png" width="32" alt=""> | Plate | Warrior, Cleric | High | None |
 
 **Heavier armor always gives more defence.** For the same piece, item level and rarity, leather beats cloth and plate beats leather. Cloth and leather armor never roll bonus defence, so they can’t overtake it.

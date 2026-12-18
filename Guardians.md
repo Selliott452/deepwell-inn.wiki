@@ -21,6 +21,7 @@ Some guardians hold someone in chains in a corner of their hall. When a party wa
 
 | Guardian | Floor | Holds | Who they are |
 | --- | --: | --- | --- |
+| Sporemother | B20 | Sorrel | A [druid](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#sorrel-the-druid), who can bring druids to the recruiting board |
 | Gorehorn | B50 | Ysra | A [soul forger](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#the-soul-forger) |
 | Rime Colossus | B60 | Nix | A goblin who [plays dice](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#dice-with-nix) |
 

@@ -14,6 +14,7 @@ Anyone or anything with a blue outline can be clicked.
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-healer.png" width="32" alt=""> | Sister Maren | Healer | After your first delve | Brews potions, and revives the party leader if everyone falls |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-trader.png" width="32" alt=""> | Sabira | Trader | After a party reaches B3 and comes home | Sells gear and materials from a stall outside |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-necro.png" width="32" alt=""> | Vesk | Necromancer | After your first death | Raises the fallen for a price |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-druid.png" width="32" alt=""> | Sorrel | Druid | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B20 | [Brings druids to the recruiting board](#sorrel-the-druid), from a table in the common room |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-nix.png" width="32" alt=""> | Nix | Goblin | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B60 | [Rolls dice with you for gold](#dice-with-nix), from the end stool at the bar |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-soul.png" width="32" alt=""> | Ysra | Soul forger | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B50 | [Makes a level 100 adventurer one rarity higher](#the-soul-forger) for gold, back at level 1 |
 
@@ -66,6 +67,12 @@ Adventurers rest in their own bed when hurt. In bed they recover 1 health every 
 | Workshops, kitchen, crypt and stall | Click the person who works there |
 
 The ten plaques on the wall of the adventurers' room show your proudest kills, guardians first.
+
+## Sorrel the druid
+
+Sorrel is held by the guardian of B20. Once a party [brings her home](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives), she takes the right-hand table in the common room.
+
+Click her and choose **Send word to the druids**. It costs nothing. One druid answers on the recruiting board straight away, and from then on druids turn up there like any other class. See [Druid](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities#druid) for what they do.
 
 ## Dice with Nix
 

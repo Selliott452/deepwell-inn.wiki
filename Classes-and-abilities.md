@@ -1,4 +1,4 @@
-There are five classes. Each has **two specializations**, also called paths, and you can switch between them whenever that person is at the inn. Switching changes their four abilities and nothing else: health, attack, armour, range, speed and ordinary attacks belong to the class. They use their abilities by themselves, following the [tactics](#tactics) you set.
+There are five classes from the start, and a sixth, the [Druid](#druid), once you [free Sorrel](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B20. Each has **two specializations**, also called paths, and you can switch between them whenever that person is at the inn. Switching changes their four abilities and nothing else: health, attack, armour, range, speed and ordinary attacks belong to the class. They use their abilities by themselves, following the [tactics](#tactics) you set.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Class | Role | Health | Attack | Defence | Range | Sight |
 | :-: | --- | --- | --: | --: | --: | --: | --: |
@@ -7,6 +7,7 @@ There are five classes. Each has **two specializations**, also called paths, and
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/class-mage.png" width="32" alt=""> | [Mage](#mage) | Damage | 16 | 7 | 0 | 5 | 6 |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/class-cleric.png" width="32" alt=""> | [Cleric](#cleric) | Healer | 26 | 4 | 2 | 4 | 6 |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/class-ranger.png" width="32" alt=""> | [Ranger](#ranger) | Ranged | 22 | 5 | 1 | 7 | 8 |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/class-druid.png" width="32" alt=""> | [Druid](#druid) | Healer or tank | 26 | 5 | 2 | 4 | 7 |
 
 Those are level 1 stats, before gear. Range and sight are in tiles. See [Levels, traits and hiring](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring) for how stats grow.
 
@@ -202,6 +203,42 @@ Never hunts alone: a loyal wolf fights at their side.
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-pack.png" width="32" alt=""> | **Call of the Pack** | 6 | Two more wolves join. A fallen companion gets back up, and a hurt one is healed. | Lasts 10 seconds | Charged by arrows and bites |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-loyal.png" width="32" alt=""> | **Loyal Wolf** | 1 | A wolf fights at their side, with its own health and bite. It gets back up after the fight, and heals between fights. | | Passive |
 
+## Druid
+
+<img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/class-druid.png" width="48" alt="">
+
+**Healer or tank, by path.** Only on the recruiting board once [Sorrel](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#sorrel-the-druid) has sent word. A Grovewarden heals from 4 tiles away. A Shapeshifter fights as a bear, up close, with its own health and armour: the one path that changes more than the abilities.
+
+| One-handed | Off hand | Two-handed | Armor |
+| --- | --- | --- | --- |
+| Spear | Tome | Staff | Leather |
+
+### Grovewarden
+
+Heals with every strike, and holds monsters in place.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Ability | Level | What it does | Power | Ready |
+| :-: | --- | --: | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-thorn.png" width="32" alt=""> | **Thorn Lash** | 1 | A quick vine strike. The sap heals whoever is worst hurt. | 50%, heals 135% | Every 2 seconds |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-tangle.png" width="32" alt=""> | **Entangle** | 3 | Vines **interrupt** a group and root it in place for 3 seconds. | 80% to each | Every 7 seconds |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-growth.png" width="32" alt=""> | **Wild Growth** | 6 | For 6 seconds, every ally heals each second. | Heals 95% a second | Charged by healing |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-bloom.png" width="32" alt=""> | **Lifebloom** | 1 | Each heal from the druid heals another 40% of its total over the next 3 seconds. | | Passive |
+
+A Grovewarden doesn't tend wounds [between fights](#between-fights).
+
+### Shapeshifter
+
+A bear at the front, drawing monsters away from everyone else. Health 660 and armour 55 in a fight, against 430 and 25 for a Grovewarden of the same level and gear.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Ability | Level | What it does | Power | Ready |
+| :-: | --- | --: | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-maul.png" width="32" alt=""> | **Maul** | 1 | A heavy bear swipe. | 85% | Every 2 seconds |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-roar.png" width="32" alt=""> | **Roar** | 3 | Every monster within 3 tiles must attack the druid. Used once one of them is attacking someone else. | Lasts 3 seconds | Every 7 seconds |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-ursine.png" width="32" alt=""> | **Ursine Form** | 6 | A great bear: 50% more health that soaks up hits first, and 40% less damage taken. | Lasts 10 seconds | Charged by taking hits |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/ability-hide.png" width="32" alt=""> | **Thick Hide** | 1 | 35% of each hit taken comes back as health over the next few seconds. | | Passive |
+
+Monsters attack a Shapeshifter over anyone up to 2.5 tiles closer.
+
 ## Tactics
 
 Open someone's character sheet and choose **Specialization**. It shows what each ability does in numbers, for that person in the gear they have on, as you would see them in a fight before the monster's armour. The percentage after a damage number is its share of their attack, including the ability's rank. Each tactic sits under the ability it controls.
@@ -219,7 +256,7 @@ Rangers and Rogues start on "Healers and shooters first". Everyone else starts o
 ## Putting a party together
 
 - **Warrior, Cleric, and people who hit hard** is the classic team. Everyone starts with the first two.
-- **Bring someone who interrupts.** Guardian, Assassin, Scoundrel, Marksman, Beastmaster and Inquisitor all can.
+- **Bring someone who interrupts.** Guardian, Assassin, Scoundrel, Marksman, Beastmaster, Inquisitor and Grovewarden all can.
 - **A Frost Mage beside someone with a heavy blow** freezes monsters for the other to [shatter](https://github.com/Selliott452/deepwell-inn/wiki/Combat#combinations).
 - **Guardian and Lightbringer** keep people alive. **Berserker and Inquisitor** deal more damage and heal from it.
 - **A Rogue** pays off everywhere: they disarm traps and bring home more gold.
