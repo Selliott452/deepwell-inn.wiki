@@ -27,7 +27,7 @@ You run an inn above a hundred-floor dungeon. You build beds, hire adventurers, 
 | Page | What it covers |
 | --- | --- |
 | [The party and delving](https://github.com/Selliott452/deepwell-inn/wiki/The-party-and-delving) | Orders, hunting, Auto progress, what makes a party turn back, and what they carry |
-| [Classes and abilities](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities) | The seven classes, their two paths each, every ability, and tactics |
+| [Classes and abilities](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities) | The eight classes, their two paths each, every ability, and tactics |
 | [Levels, traits and hiring](https://github.com/Selliott452/deepwell-inn/wiki/Levels-traits-and-hiring) | Stats, experience, personality traits and the recruiting board |
 | [Combat](https://github.com/Selliott452/deepwell-inn/wiki/Combat) | What to watch for, how damage and defence work, the battle report, and every status effect |
 

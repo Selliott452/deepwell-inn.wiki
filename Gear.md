@@ -15,11 +15,11 @@ Every class can fight with a one-handed weapon and an off hand, or with a two-ha
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-mace.png" width="32" alt=""> | Mace | One | Warrior, Cleric | +1 defence |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-dagger.png" width="32" alt=""> | Dagger | One | Rogue, Bard | Less attack, +5% crit |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-spear.png" width="32" alt=""> | Spear | One | Warrior, Druid | Defence worth a fifth of its attack |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-staff.png" width="32" alt=""> | Staff | Two | Mage, Cleric, Druid | Hits hard, with health |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-staff.png" width="32" alt=""> | Staff | Two | Mage, Cleric, Druid, Bonecaller | Hits hard, with health |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-bow.png" width="32" alt=""> | Shortbow | Two | Ranger | Hits hard |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-great.png" width="32" alt=""> | Greatsword | Two | Warrior | Hits hardest of all |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-twin.png" width="32" alt=""> | Twin blades | Two | Rogue | Hits hard, +6% crit |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-wand.png" width="32" alt=""> | Wand | One | Mage, Bard | Softer, with some health |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-wand.png" width="32" alt=""> | Wand | One | Mage, Bard, Bonecaller | Softer, with some health |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/weapon-xbow.png" width="32" alt=""> | Hand crossbow | One | Ranger | Softer, +4% crit |
 
 ### Off hands
@@ -27,7 +27,7 @@ Every class can fight with a one-handed weapon and an off hand, or with a two-ha
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Off hand | Used by | Gives |
 | :-: | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-shield.png" width="32" alt=""> | Shield | Warrior, Cleric | Defence |
-| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-tome.png" width="32" alt=""> | Tome | Mage, Cleric, Druid, Bard | Attack and health |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-tome.png" width="32" alt=""> | Tome | Mage, Cleric, Druid, Bard, Bonecaller | Attack and health |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-knife.png" width="32" alt=""> | Parrying dagger | Rogue | Attack and crit |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/off-quiver.png" width="32" alt=""> | Quiver | Ranger | Attack and crit |
 

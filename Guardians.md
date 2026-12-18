@@ -24,6 +24,7 @@ Some guardians hold someone in chains in a corner of their hall. When a party wa
 | Barrow King | B10 | Hilde | A cook who [serves the party food and drink](https://github.com/Selliott452/deepwell-inn/wiki/The-kitchen) |
 | Sporemother | B20 | Sorrel | A [druid](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#sorrel-the-druid), who can bring druids to the recruiting board |
 | Tidecaller | B30 | Ondine | A [bard](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#ondine-the-bard), who can bring bards to the recruiting board |
+| Hollow Matron | B40 | Morrow | A [bonecaller](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#morrow-the-bonecaller) and Vesk's old apprentice, who can bring bonecallers to the recruiting board |
 | Gorehorn | B50 | Ysra | A [soul forger](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#the-soul-forger) |
 | Rime Colossus | B60 | Nix | A goblin who [plays dice](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#dice-with-nix) |
 

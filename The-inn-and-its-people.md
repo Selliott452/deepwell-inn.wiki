@@ -16,6 +16,7 @@ Anyone or anything with a blue outline can be clicked.
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-necro.png" width="32" alt=""> | Vesk | Necromancer | After your first death | Raises the fallen for a price |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-druid.png" width="32" alt=""> | Sorrel | Druid | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B20 | [Brings druids to the recruiting board](#sorrel-the-druid), from a table in the common room |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-ondine.png" width="32" alt=""> | Ondine | Bard | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B30 | [Brings bards to the recruiting board](#ondine-the-bard), from beside Pell in the common room |
+| <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-morrow.png" width="32" alt=""> | Morrow | Bonecaller | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B40 | [Brings bonecallers to the recruiting board](#morrow-the-bonecaller), from the crypt beside Vesk |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-nix.png" width="32" alt=""> | Nix | Goblin | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B60 | [Rolls dice with you for gold](#dice-with-nix), from the end stool at the bar |
 | <img src="https://raw.githubusercontent.com/Selliott452/deepwell-inn/main/wiki/img/staff-soul.png" width="32" alt=""> | Ysra | Soul forger | [Rescued](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives) from the guardian of B50 | [Makes a level 100 adventurer one rarity higher](#the-soul-forger) for gold, back at level 1 |
 
@@ -80,6 +81,12 @@ Click her and choose **Send word to the druids**. It costs nothing. One druid an
 Ondine sang beside Pell for years, until the guardian of B30 kept her in its chapel. Once a party [brings her home](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives), she stands beside Pell in the common room.
 
 Click her and choose **Send word to the bards**. It costs nothing. One bard answers on the recruiting board straight away, and from then on bards turn up there like any other class. See [Bard](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities#bard) for what they do.
+
+## Morrow the bonecaller
+
+Morrow learned his craft from Vesk, then went down into the Deepwell to learn more, until the guardian of B40 kept him in its hall. Once a party [brings him home](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives), he stands in the crypt beside Vesk.
+
+Click him and choose **Send word to the bonecallers**. It costs nothing. One bonecaller answers on the recruiting board straight away, and from then on bonecallers turn up there like any other class. See [Bonecaller](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities#bonecaller) for what they do.
 
 ## Dice with Nix
 
