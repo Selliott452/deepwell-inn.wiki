@@ -1,4 +1,4 @@
-Hilde serves **one food and one drink** to the whole party. The effects last all day and reach them wherever they are.
+Hilde is held by the guardian of B10. Once a party [brings her home](https://github.com/Selliott452/deepwell-inn/wiki/Guardians#captives), she serves **one food and one drink** to the whole party. An inn started before she became a captive already has her. The effects last all day and reach them wherever they are.
 
 ## Food
 

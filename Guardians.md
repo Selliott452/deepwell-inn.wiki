@@ -21,6 +21,7 @@ Some guardians hold someone in chains in a corner of their hall. When a party wa
 
 | Guardian | Floor | Holds | Who they are |
 | --- | --: | --- | --- |
+| Barrow King | B10 | Hilde | A cook who [serves the party food and drink](https://github.com/Selliott452/deepwell-inn/wiki/The-kitchen) |
 | Sporemother | B20 | Sorrel | A [druid](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#sorrel-the-druid), who can bring druids to the recruiting board |
 | Gorehorn | B50 | Ysra | A [soul forger](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#the-soul-forger) |
 | Rime Colossus | B60 | Nix | A goblin who [plays dice](https://github.com/Selliott452/deepwell-inn/wiki/The-inn-and-its-people#dice-with-nix) |
@@ -83,7 +84,7 @@ Between these, a guardian takes turns between the crushing blow and the dread pu
 2. **Bring four or five people**, with a Warrior and a Cleric among them, and someone who can [interrupt](https://github.com/Selliott452/deepwell-inn/wiki/Combat#combinations).
 3. **Fill the belts** with the strongest [potions](https://github.com/Selliott452/deepwell-inn/wiki/Potions-belts-packs-and-stones#potions) you can brew.
 4. **Put on every upgrade**, and craft something for the weakest slots. Gear counts as much as levels: pieces from about seven floors up give you a fair fight, pieces from the floor above make it comfortable, and pieces from twenty floors up usually lose it.
-5. **Serve a good meal** that day. See [The kitchen](https://github.com/Selliott452/deepwell-inn/wiki/The-kitchen).
+5. **Serve a good meal** that day, once Hilde is home. See [The kitchen](https://github.com/Selliott452/deepwell-inn/wiki/The-kitchen).
 6. **Check their [tactics](https://github.com/Selliott452/deepwell-inn/wiki/Classes-and-abilities#tactics).** One person set to "Hold it to interrupt or shatter" stops far more dread pulses.
 7. Set the floor and send them. Near a guardian, people drink at half health, and fall back below 35% if they have no potions.
 
